@@ -3,19 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Sorted — a personal-finance tracker that keeps your finances private to your device.">
+<meta name="theme-color" content="#0b1120">
+<link rel="canonical" href="https://bo3skr.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sorted">
+<meta property="og:title" content="Sorted">
+<meta property="og:description" content="Your finances, private to your device.">
+<meta property="og:url" content="https://bo3skr.github.io/">
+<meta property="og:image" content="https://bo3skr.github.io/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sorted">
+<meta name="twitter:description" content="Your finances, private to your device.">
+<meta name="twitter:image" content="https://bo3skr.github.io/og-image.png">
 <title>Sorted</title>
-<style>
-  :root { --bg:#0b1120; --ink:#f8fafd; --muted:#a8b3c7; --accent:#2f6bff; }
-  body { margin:0; background:var(--bg); color:var(--ink);
-         font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-         display:flex; min-height:100vh; align-items:center; justify-content:center; text-align:center; }
-  .wrap { padding:40px 22px; }
-  h1 { font-size:2.4rem; margin:.2em 0; }
-  p { color:var(--muted); }
-  a { color:var(--accent); margin:0 10px; }
-</style>
+<link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="home">
 <div class="wrap">
   <h1>Sorted</h1>
   <p>Your finances, private to your device.</p>
